@@ -1,0 +1,5 @@
+pkgs/
+*.pkg
+*.dmg
+.DS_Store
+
